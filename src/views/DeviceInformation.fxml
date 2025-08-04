@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" stylesheets="@deviceinformation.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DeviceInformationController">
+   <children>
+      <HBox alignment="CENTER" layoutX="129.0" prefHeight="109.0" prefWidth="549.0" style="-fx-background-color: #5EFDE5; -fx-border-color: #000000; -fx-border-width: 2px;" styleClass="header" stylesheets="@deviceinformation.css">
+         <children>
+            <Label alignment="CENTER" contentDisplay="CENTER" text="Lab Management System">`
+               <font>
+                  <Font size="31.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <VBox prefHeight="108.0" prefWidth="126.0" style="-fx-background-color: #5EFDE5; -fx-border-color: #000000; -fx-border-width: 2px; -fx-padding: 10px;">
+         <children>
+            <ImageView id="user" fitHeight="59.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/user.png" />
+               </image>
+            </ImageView>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="User:" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Today:" />
+         </children>
+      </VBox>
+      <VBox alignment="TOP_CENTER" layoutY="144.0" prefHeight="259.0" prefWidth="126.0" spacing="8.0" style="-fx-background-color: #00C990; -fx-padding: 10 10 10 10; -fx-border-color: black; -fx-border-width: 2px;">
+         <children>
+            <Button alignment="CENTER" mnemonicParsing="false" style="-fx-background-color: #FFFFFF; -fx-padding: 2 2 2 2; -fx-min-height: 5px; -fx-background-radius: 5px;" styleClass="menu-button" stylesheets="@../css/DeviceInformation.css" text="User management" textFill="#0d0d0d" />
+            <Button alignment="CENTER" mnemonicParsing="false" prefHeight="20.0" prefWidth="150.0" style="-fx-background-color: #FFFFFF; -fx-padding: 2 2 2 2; -fx-min-height: 5px; -fx-background-radius: 5px;" text="Authentication" textFill="#0d0d0d" />
+            <Button alignment="CENTER" mnemonicParsing="false" prefHeight="20.0" prefWidth="150.0" style="-fx-background-color: #FFFFFF; -fx-padding: 2 2 2 2; -fx-min-height: 5px; -fx-background-radius: 5px;" text="Lab Management" textFill="#0d0d0d" />
+            <Button alignment="CENTER" mnemonicParsing="false" prefHeight="20.0" prefWidth="150.0" style="-fx-background-color: #FFFFFF; -fx-padding: 2 2 2 2; -fx-min-height: 5px; -fx-background-radius: 5px;" text="BookingManagement" textFill="#0d0d0d">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button alignment="CENTER" mnemonicParsing="false" prefHeight="20.0" prefWidth="150.0" style="-fx-background-color: #FFFFFF; -fx-padding: 2 2 2 2; -fx-min-height: 5px; -fx-background-radius: 5px;" text="Notification" textFill="#0d0d0d">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" layoutY="112.0" prefHeight="35.0" prefWidth="126.0" spacing="10.0" style="-fx-background-color: #00C990; -fx-border-color: black; -fx-border-width: 2px;">
+         <children>
+            <ImageView fitHeight="29.0" fitWidth="32.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/icons8-menu-50.png" />
+               </image>
+            </ImageView>
+            <Text fill="#fffefe" strokeType="OUTSIDE" strokeWidth="0.0" text="Menu">
+               <font>
+                  <Font size="23.0" />
+               </font>
+            </Text>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutX="129.0" layoutY="112.0" prefHeight="29.0" prefWidth="132.0" style="-fx-background-color: #00976C; -fx-border-width: 2px; -fx-border-color: black;">
+         <children>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Lab management" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutX="129.0" layoutY="139.0" prefHeight="35.0" prefWidth="549.0" style="-fx-background-color: #00976C; -fx-border-width: 2px; -fx-border-color: black;">
+         <children>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="  Device Information">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Text>
+         </children>
+      </HBox>
+      <AnchorPane layoutX="129.0" layoutY="167.0" prefHeight="236.0" prefWidth="547.0" style="-fx-background-color: #D9D9D9; -fx-border-color: black; -fx-border-width: 2px;">
+         <children>
+            <TableView layoutX="6.0" layoutY="6.0" prefHeight="93.0" prefWidth="443.0" style="-fx-border-color: black;">
+              <columns>
+                <TableColumn prefWidth="36.0" text="ID" />
+                <TableColumn prefWidth="114.0" text="Name" />
+                  <TableColumn prefWidth="75.0" text="Room" />
+                  <TableColumn prefWidth="81.0" text="OS" />
+                  <TableColumn prefWidth="78.0" text="Specs" />
+                  <TableColumn prefWidth="58.0" text="Actions" />
+              </columns>
+            </TableView>
+            <AnchorPane layoutX="7.0" layoutY="101.0" prefHeight="130.0" prefWidth="443.0" style="-fx-background-color: rgba(0, 161, 223, 0.2); -fx-border-color: #130BFF; -fx-border-width: 2px;">
+               <children>
+                  <VBox layoutY="6.0" prefHeight="119.0" prefWidth="192.0" spacing="10.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="23.0" prefWidth="192.0" spacing="5.0">
+                           <children>
+                              <Label alignment="CENTER" text="  ID  " textFill="#0902da" />
+                              <TextField style="-fx-background-color: white; -fx-border-color: black;" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="27.0" prefWidth="143.0" spacing="5.0">
+                           <children>
+                              <Text fill="#0902da" strokeType="OUTSIDE" strokeWidth="0.0" text=" Text" />
+                              <TextField style="-fx-background-color: white; -fx-border-color: black;" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <VBox alignment="TOP_CENTER" layoutX="198.0" layoutY="3.0" prefHeight="119.0" prefWidth="198.0" spacing="5.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="28.0" prefWidth="198.0">
+                           <children>
+                              <Label text="Room" textFill="#0902da" />
+                              <TextField prefWidth="153.0" style="-fx-background-color: white; -fx-border-color: black;" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="28.0" prefWidth="198.0">
+                           <children>
+                              <Label text="OS     " textFill="#0902da" />
+                              <TextField style="-fx-background-color: white; -fx-border-color: black;" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="28.0" prefWidth="198.0">
+                           <children>
+                              <Label text="Specs" textFill="#0902da" />
+                              <TextField style="-fx-background-color: white; -fx-border-color: black;" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="453.0" layoutY="101.0" prefHeight="130.0" prefWidth="92.0" style="-fx-border-color: #130BFF; -fx-background-color: rgba(0, 161, 223, 0.2); -fx-border-width: 2px;">
+               <children>
+                  <VBox alignment="CENTER" layoutX="5.0" layoutY="1.0" prefHeight="119.0" prefWidth="83.0" spacing="5.0">
+                     <children>
+                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="53.0" style="-fx-background-radius: 8px;" text="Add" textFill="RED" />
+                        <Button mnemonicParsing="false" style="-fx-background-radius: 8px;" text="Update" textFill="RED" />
+                        <Button mnemonicParsing="false" prefHeight="21.0" prefWidth="51.0" style="-fx-background-radius: 8px;" text="Delete" textFill="RED" />
+                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="51.0" style="-fx-background-radius: 8px;" text="Reset" textFill="RED" />
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+      <TextField layoutX="261.0" layoutY="112.0" prefHeight="20.0" prefWidth="417.0" style="-fx-border-color: black; -fx-border-width: 2px;" />
+      <ImageView fitHeight="28.0" fitWidth="26.0" layoutX="263.0" layoutY="114.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/icons8-search-30.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="289.0" layoutY="132.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-opacity: 0.5;" text="Search..." />
+   </children>
+</AnchorPane>
